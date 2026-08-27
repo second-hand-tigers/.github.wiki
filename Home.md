@@ -2,7 +2,7 @@
 
 This wiki hosts content that is applicable to all resources and repositories in the Second Hand Tigers Organization. 
 
-# Use policy
+# Second Hand Tigers Organization Use policy
 In the base, Github has its own policies that are required as part of the terms of use for using Github, and these are to be adhered to as they are our license to use Github to host our content and work product.  It is expected that all contributors have reviewed and are familiar with Githubs terms and conditions policies.  When you created your github account, you in fact had to acknowledge you understood and abide by them.
 [Github Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service)
 
