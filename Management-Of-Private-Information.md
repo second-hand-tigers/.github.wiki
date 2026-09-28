@@ -49,7 +49,7 @@ Second-Hand Tigers does not use cookies, analytics, tracking, accounts, sign-ups
 
 ### Email
 
-If you write to second-hand-tigers@googlegroups.com, we receive your email address and message. We use them only to respond, and we do not sell or share them. Access is limited to the organization's owners, and the group's archive is private. **[CONFIRM: verify the Google Group settings before publishing]**
+If you write to second-hand-tigers@googlegroups.com, we receive your email address and message. We use them only to respond, and we do not sell or share them. Access is limited to the organization's owners, and the group's archive is private.
 
 ### Third-party platforms
 
