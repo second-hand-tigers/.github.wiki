@@ -1,4 +1,4 @@
-# Management of Private Information
+# Second-Hand Tigers Management Of Private Information
 
 Second-Hand Tigers publishes openly, and what is published on GitHub is effectively permanent. Issues, comments, wiki pages, and file history are public, copied by forks and search engines, and hard to fully retract. This page explains how contributors protect other people's private information and how the organization itself handles personal information. It applies to every repository, wiki, and Issue in the organization.
 
