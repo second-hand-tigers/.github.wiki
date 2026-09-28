@@ -22,6 +22,16 @@ When the acting custodian steps back under normal circumstances, they and the ba
 
 A change in custodian does not change any repository's license, content, or existing contributor agreements. Those stand on their own regardless of who administers the organization.
 
+## Issue template for new backup owner onboarding
+Issue Title: Custodian succession — add backup Owner
+- [] Backup custodian identified and has agreed to the role: [name]
+- [] Create/confirm his GitHub account
+- [] Add him as a member of the organization
+- [] Grant Owner role now, not deferred to a future handover — this is what prevents lockout if I'm suddenly unable to act
+- [] Walk him through custodian responsibilities (this policy page, CONTRIBUTING.md, licensing decisions doc)
+- [] Confirm he can independently access org settings (spot-check, not just role assignment)
+- [] Close this issue once backup Owner access is confirmed working
+
 ## Changes to this page
 
 We may update this page as our practices change. The wiki history records every change.
