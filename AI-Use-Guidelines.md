@@ -40,12 +40,7 @@ Raw AI-assisted material (overviews, research summaries, draft ideas, discussion
 
 Everything in this organization is shared under open licenses (see CONTRIBUTING.md), and you can only license what you authored. The U.S. Copyright Office's January 2025 report on copyrightability concludes:
 
-> "Copyright law has long adapted to new technology and can enable case-by
-case determinations as to whether AI-generated outputs reflect sufficient human contribution to 
-warrant copyright protection.  As described above, in many circumstances these outputs will be 
-copyrightable in whole or in part—where AI is used as a tool, and where a human has been able 
-to determine the expressive elements they contain.  Prompts alone, however, at this stage are 
-unlikely to satisfy those requirements. "
+> "Copyright law has long adapted to new technology and can enable case-by-case determinations as to whether AI-generated outputs reflect sufficient human contribution to warrant copyright protection. As described above, in many circumstances these outputs will be copyrightable in whole or in part—where AI is used as a tool, and where a human has been able to determine the expressive elements they contain. Prompts alone, however, at this stage are unlikely to satisfy those requirements."
 >
 > — U.S. Copyright Office, [*Copyright and Artificial Intelligence, Part 2: Copyrightability*](https://copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf) (Jan. 2025), Part V (Conclusion)
 
