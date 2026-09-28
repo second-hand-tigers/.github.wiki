@@ -8,3 +8,4 @@ In the base, [GitHub Terms of Service](https://docs.github.com/en/site-policy/gi
 In areas where Second Hand Tigers's policy is more strict than Github TOS, those requirements are in addition to, not instead of the Github TOS, and new members are required to familiarize themselves with them as part of the onboarding process
 * [Management of Private Information](./Management-of-Private-Information)
 * [AI Use Guidelines](./AI-Use-Guidelines)
+* [Governance & Succession](./Governance-and-Succession)
